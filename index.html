@@ -8,10 +8,20 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
+@font-face{
+    font-family:"Apple Garamond";
+    src:local("AppleGaramond-Light"),
+        url("fonts/AppleGaramond-Light.woff2") format("woff2"),
+        url("fonts/AppleGaramond-Light.ttf") format("truetype");
+    font-weight:300;
+    font-style:normal;
+    font-display:swap;
+}
+  
 :root{
   --bg:#F6F3EC; --surface:#EDE8DC; --ink:#2B2926; --muted:#6B665D; --line:#CFC8B8;
   --sage:#9FAE98; --sage-deep:#5E6F58; --btn:#2B2926; --btn-ink:#F6F3EC;
-  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --serif:"Apple Garamond",Georgia,"Times New Roman",serif;
   --sans:"Jost","Helvetica Neue",Arial,sans-serif;
   box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
   color-scheme:light;
